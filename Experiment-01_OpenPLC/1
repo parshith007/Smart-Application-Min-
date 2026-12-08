@@ -1,0 +1,10 @@
+# Experiment 1 – OpenPLC Installation and I/O Mapping
+
+## Aim
+To create a basic PLC project using Ladder Diagram and verify digital input and output operation.
+
+## Software
+OpenPLC Editor
+
+## Result
+Basic ladder logic created and tested using the simulator.
